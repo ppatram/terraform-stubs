@@ -16,10 +16,10 @@ terraform {
 }
 
 
-module "custbucket"{
-	source = "./modules/custbucket"
-	bucket_name = var.bucket_name
-	bucket_count = var.bucket_count
+module "custbucket" {
+  source       = "./modules/custbucket"
+  bucket_name  = var.bucket_name
+  bucket_count = var.bucket_count
 }
 
 
